@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#37B0E7">
+    
+    <TextView
+        android:id="@+id/welcome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome to"
+        android:fontFamily="@font/poppins_bold"
+        android:textSize="35sp"
+        android:textColor="#ffffff"
+        android:layout_marginTop="180dp"
+        android:textAlignment="center"/>
+
+    <ImageView
+        android:id="@+id/logo1"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/blockchain_dot_com_svgrepo_com"
+        android:layout_marginTop="280dp"
+        android:layout_marginLeft="105dp"/>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="450dp"
+            android:padding="25dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your Ultimate Learning Companion"
+                android:textSize="20sp"
+                android:fontFamily="@font/poppins_semibold"
+                android:textAlignment="center"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Say goodbye to boring lessons and hard to use platforms.Educafy is not just another e-learning app  it’s a revolution in education, designed to make learning smarter, simpler, and way more fun."
+                android:textAlignment="center"
+                android:fontFamily="@font/poppins_light"
+                android:layout_marginTop="60dp"
+                android:textColor="#ffffff"/>
+        </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:layout_marginTop="650dp"
+        android:background="@drawable/curvesisi">
+
+        <Button
+            android:id="@+id/signin"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="40dp"
+            android:text="SIGN IN"
+            android:fontFamily="@font/poppins_bold"
+            android:textColor="#ffffff"
+            android:backgroundTint="#37B0E7"/>
+    </RelativeLayout>
+</RelativeLayout>

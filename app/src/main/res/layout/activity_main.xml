@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#37B0E7">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="150dp"
+        android:layout_marginTop="85dp">
+    <TextView
+        android:id="@+id/tekslogo1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Educafy"
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:layout_marginTop="100dp"
+        android:layout_marginLeft="160dp"
+        android:fontFamily="@font/poppins_semibold"
+        />
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="94dp"
+        android:id="@+id/image1"
+        android:src="@drawable/blockchain_dot_com_svgrepo_com" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="330dp"
+        android:layout_marginRight="30dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="250dp"
+        android:padding="18dp"
+        android:background="@drawable/bg_rounded_layout">
+
+        <TextView
+            android:id="@+id/tekslogin1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome!"
+            android:fontFamily="@font/poppins_bold"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#000000"/>
+        <TextView
+            android:id="@+id/tekslogin2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign in into your account"
+            android:fontFamily="@font/poppins_light"
+            android:textSize="12sp"
+            android:paddingTop="30dp"
+            android:textColor="#000000"/>
+        <EditText
+            android:id="@+id/inputlogin1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/profile_svgrepo_com"
+            android:hint="Email"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:textColorHint="#66000000"
+            android:fontFamily="@font/poppins_light"
+            android:layout_marginTop="60dp"
+            android:background="@drawable/rounded_input"
+            android:drawablePadding="10dp"
+            android:inputType="text"
+            android:minHeight="55dp"
+            android:minWidth="500dp"
+            android:paddingHorizontal="15dp"/>
+
+        <EditText
+            android:id="@+id/inputlogin2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/lock_svgrepo_com"
+            android:hint="Password"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:textColorHint="#66000000"
+            android:fontFamily="@font/poppins_light"
+            android:layout_marginTop="130dp"
+            android:background="@drawable/rounded_input"
+            android:drawablePadding="10dp"
+            android:inputType="text"
+            android:minHeight="55dp"
+            android:minWidth="500dp"
+            android:paddingHorizontal="15dp"/>
+
+        <CheckBox
+            android:id="@+id/checkbox_remember"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Remember me"
+            android:layout_marginTop="185dp"
+            android:layout_marginLeft="5dp"
+            android:fontFamily="@font/poppins_light"
+            android:textSize="12sp"
+            android:textColor="#000000"
+            android:button="@drawable/checkbox_selector"
+            android:paddingStart="5dp"
+            android:paddingTop="3dp"
+            android:drawablePadding="8dp"/>
+
+        <TextView
+            android:id="@+id/forgotpasswordlogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Forgot Password?"
+            android:layout_marginTop="200dp"
+            android:layout_marginLeft="170dp"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true"
+            android:textColor="#37B0E7"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/login"
+            android:layout_marginTop="240dp"
+            android:layout_centerHorizontal="true"
+            android:text="Login"
+            android:textColor="@color/white"
+            android:backgroundTint="#37B0E7"/>
+    </RelativeLayout>
+</RelativeLayout>
